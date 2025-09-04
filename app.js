@@ -41,15 +41,5 @@ const result = engine.predict(timeSeriesData, predictionRequest);
 //console.log('Predictions:', result.predictions); //THIS IS FOR ALL TIME INTERVALS
 //console.log('Confidence Intervals:', result.confidenceIntervals);
 
-// ...existing code to get result...
-const predictions = result.predictions;
 
-// Print only the last prediction for each interval
-for (const interval in predictions) {
-  const arr = predictions[interval];
-  const lastValue = arr[arr.length - 1]; // or arr.at(-1)
-  console.log(`Prediction after ${interval} minutes:`, lastValue);
-}
-
-// Optionally keep metrics output
 console.log('Metrics:', result.metrics);
